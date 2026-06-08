@@ -1,0 +1,36 @@
+# ── Node / Backend ──────────────────────────────────────────────
+node_modules/
+backend/.env
+backend/dist/
+npm-debug.log*
+yarn-error.log*
+
+# ── Flutter / Mobile ─────────────────────────────────────────────
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/build/
+mobile/.packages
+mobile/pubspec.lock
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/key.properties
+mobile/*.apk
+
+# ── Docker ───────────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ── Environment ──────────────────────────────────────────────────
+.env
+*.env
+!.env.example
+!backend/.env.example
+
+# ── OS ───────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ──────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.iml
